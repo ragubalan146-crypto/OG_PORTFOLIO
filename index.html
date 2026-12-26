@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ragu Balan | Software Engineer & AI/ML Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated Galaxy Background -->
+  <canvas id="galaxy-canvas"></canvas>
+  <div class="nebula-overlay"></div>
+
+  <!-- Sudden Starburst Explosion Canvas -->
+  <canvas id="burst-canvas"></canvas>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <strong>RAGU BALAN</strong>
+        <span>Software Engineer &amp; AI/ML Developer</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about" data-effect="fx-about" class="trigger">About</a></li>
+        <li><a href="#matrix" data-effect="fx-matrix" class="trigger">Projects Matrix</a></li>
+        <li><a href="#skills" data-effect="fx-skills" class="trigger">Skills</a></li>
+        <li><a href="#contact" data-effect="fx-contact" class="trigger nav-btn">Get in Touch</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Quick Interactive Subheadings -->
+    <div class="subheading-bar">
+      <a href="#about" data-effect="fx-about" class="sub-pill trigger">About</a>
+      <a href="#matrix" data-effect="fx-matrix" class="sub-pill trigger">Projects Matrix</a>
+      <a href="#skills" data-effect="fx-skills" class="sub-pill trigger">Skills</a>
+      <a href="#contact" data-effect="fx-contact" class="sub-pill trigger">Get in Touch</a>
+    </div>
+
+    <!-- 1. About Subheading & Content -->
+    <section id="about">
+      <h2 class="section-subheading trigger" data-target="about" data-effect="fx-about">About</h2>
+      <div class="hero-card">
+        <div>
+          <h1>Hi, I’m Ragu Balan</h1>
+          <div class="subtitle">Full-Stack Developer &amp; AI / ML Engineer</div>
+          <p>
+            B.Tech Student at Saranathan College of Engineering (2027) |
+            Building intelligent LLM systems and backend automation.
+          </p>
+          <div class="btn-group">
+            <a href="https://github.com/ragubalan146-crypto/email-generator" target="_blank" class="btn btn-white">View GitHub Projects</a>
+            <a href="#matrix" data-effect="fx-matrix" class="btn btn-outline trigger">View Projects Matrix</a>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">AI / ML</span>
+            <span class="tag">LLMs</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <img src="profile.jpg" alt="Ragu Balan" class="hero-photo" />
+          <div class="photo-badge">Ragu Balan • Software Engineer</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Projects Matrix Subheading & Content -->
+    <section id="matrix">
+      <h2 class="section-subheading trigger" data-target="matrix" data-effect="fx-matrix">Projects Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Section</th>
+              <th>Item / Title</th>
+              <th>Photo / Preview</th>
+              <th>Details &amp; Tech Stack</th>
+              <th>Action / Links</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Profile</strong></td>
+              <td>Ragu Balan</td>
+              <td><img src="profile.jpg" alt="Ragu Balan" class="thumb-circle" /></td>
+              <td>Full-Stack &amp; AI/ML, Saranathan College of Engineering (B.Tech, 2027)</td>
+              <td><a href="https://www.linkedin.com/feed/foryou/" target="_blank">View LinkedIn</a></td>
+            </tr>
+            <tr>
+              <td><strong>Flagship Project</strong></td>
+              <td>AI Email Generator</td>
+              <td><img src="project-email.jpg" alt="AI Email Generator" class="thumb-rect" /></td>
+              <td>Python, Streamlit, Groq API, Gmail API. LLM-based email automation &amp; summarization.</td>
+              <td><a href="https://github.com/ragubalan146-crypto/email-generator" target="_blank">github.com/ragubalan146-crypto/email-generator</a></td>
+            </tr>
+            <tr>
+              <td><strong>Experience</strong></td>
+              <td>Gee Vee Enterprises</td>
+              <td><img src="team.jpg" alt="Team Collaboration" class="thumb-rect" /></td>
+              <td>Part-time operations, teamwork, discipline, and time management alongside coursework.</td>
+              <td>Verified Experience</td>
+            </tr>
+            <tr>
+              <td><strong>Awards</strong></td>
+              <td>Takshak '24 Fest</td>
+              <td><img src="takshak24.jpg" alt="Takshak 24 Certificate" class="thumb-rect" /></td>
+              <td>Karpagam College of Engineering National Level Management Fest (6 Dec 2024).</td>
+              <td>Certificate Verified</td>
+            </tr>
+            <tr>
+              <td><strong>Certification</strong></td>
+              <td>BIG LEARN</td>
+              <td><img src="biglearn.jpg" alt="BIG LEARN Certificate" class="thumb-rect" /></td>
+              <td>Hands-on technical training and collaborative project completion.</td>
+              <td>Certificate Verified</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. Skills Subheading & Content -->
+    <section id="skills">
+      <h2 class="section-subheading trigger" data-target="skills" data-effect="fx-skills">Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Languages</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">C</span>
+            <span class="tag">SQL</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Backend &amp; Databases</h3>
+          <div class="tags">
+            <span class="tag">Flask</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>AI / ML &amp; Tools</h3>
+          <div class="tags">
+            <span class="tag">Groq API</span>
+            <span class="tag">Gemini API</span>
+            <span class="tag">NLP</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Git / GitHub</span>
+            <span class="tag">AWS EC2 / S3</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Get in Touch Subheading & Content -->
+    <section id="contact">
+      <h2 class="section-subheading trigger" data-target="contact" data-effect="fx-contact">Get in Touch</h2>
+      <div class="grid">
+        <div class="card contact-card">
+          <span>Phone</span>
+          <a href="tel:+918610128452">+91 86101 28452</a>
+        </div>
+        <div class="card contact-card">
+          <span>Email</span>
+          <a href="mailto:ragubalan146@gmail.com">ragubalan146@gmail.com</a>
+        </div>
+        <div class="card contact-card">
+          <span>LinkedIn</span>
+          <a href="https://www.linkedin.com/feed/foryou/" target="_blank">linkedin.com/feed/foryou/</a>
+        </div>
+        <div class="card contact-card">
+          <span>GitHub</span>
+          <a href="https://github.com/ragubalan146-crypto" target="_blank">github.com/ragubalan146-crypto</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Ragu Balan • Tiruchirappalli, Tamil Nadu • Open to Software &amp; AI/ML Opportunities
+    </div>
+  </footer>
+
+  <!-- Galaxy Starfield + Sudden Starburst Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
